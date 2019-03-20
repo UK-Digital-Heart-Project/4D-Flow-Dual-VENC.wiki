@@ -20,6 +20,8 @@ Within the nominated output directory, the following folders are created, with s
 5. OFFLINE - SCREENSHOTS - NON-RIGID.
 6. DISPLACEMENT FIELDS.
 
+Note that older data sets lacking folders (4) and (6) will have been processed by earlier versions of the merging script.
+
 There is also a plain-text summary file:
 
 Summary - Non-Rigid Co-Registration.txt
