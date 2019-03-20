@@ -22,4 +22,4 @@ Within the nominated output directory, the following folders are created, with s
 
 There is also a plain-text summary file:
 
-Summary - Non-Rigid Co-Registration.txt
+   Summary - Non-Rigid Co-Registration.txt
