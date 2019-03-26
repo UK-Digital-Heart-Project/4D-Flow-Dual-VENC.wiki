@@ -27,6 +27,7 @@
         To locate dual-Venc or merged data in the “4D FLOW MRI DATA” folder – select the subject, then select “RIGID 
         REGISTRATION”, then select the dual-Venc encoding direction. 
         All rigid registration folders contain 6 folders and a summary text file:
+
         **Note**: Offline - Moco Fused Velocity - Rigid - contains the dual-Venc PC MRI data 
           Offline - Screenshots – Rigid – contain montages showing image registration pre and post registration 
           Summary - Rigid Co-Registration.txt – details information on Venc, Slope and Offset values 
