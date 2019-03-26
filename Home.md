@@ -2,6 +2,7 @@
 
 
 (1) to (5) infer folder levels
+
 (1)	All 2D and 4D flow data are located in the following directory: S:\4-D Flow MRI
 
 (2)	To obtain 2D and 4D flow data refer to “2D FLOW MRI DATA” and “4D FLOW MRI DATA” folders.
