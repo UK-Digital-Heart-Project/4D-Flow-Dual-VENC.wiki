@@ -58,7 +58,7 @@ Within the nominated output directory, the following folders are created, with s
 09. OFFLINE - SCREENSHOTS - NON-RIGID or OFFLINE - SCREENSHOTS - RIGID.
 10. OFFLINE - DISPLACEMENT FIELDS - NON-RIGID or OFFLINE - TRANSFORMATION MATRICES - RIGID.
 
-Note that any older data sets lacking folders some of these folders will have been processed by earlier versions of the merging scripts.
+Note that any older data sets lacking some of these folders will have been processed by earlier versions of the merging scripts.
 
 There is also a plain-text summary file:
 
