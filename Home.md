@@ -63,3 +63,7 @@ Note that any older data sets lacking some of these folders will have been proce
 There is also a plain-text summary file:
 
 Summary - Non-Rigid Co-Registration.txt OR Summary - Rigid Co-Registration.txt.
+
+And finally, an XLSX summary file, with detailed information grouped into several tabs:
+
+Processing Summary.xlsx.
